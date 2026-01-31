@@ -1,5 +1,11 @@
 This project showcases an interactive Power BI Sales Performance Dashboard designed to track, analyze, and visualize distributor and retail sales across regions, teams, and time periods. The dashboard provides a single, decision-ready view of sales performance with dynamic filters and geographic insights.
 
+![Uploading image.png…]()
+
+
+
+
+
 🎯 Key Business Objectives
 
 Monitor total sales and monthly performance trends
